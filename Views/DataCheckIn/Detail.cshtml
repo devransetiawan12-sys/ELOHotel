@@ -1,0 +1,61 @@
+﻿@model ELOHotel.Models.CheckIn
+
+@{
+    ViewData["Title"] = "Detail Check In";
+}
+
+<div class="container">
+    <h2>Detail Data Check In</h2>
+
+    <table width="100%" cellpadding="8">
+        <tr>
+            <td><b>NIK</b></td>
+            <td>@Model.NIK</td>
+        </tr>
+        <tr>
+            <td><b>Nama</b></td>
+            <td>@Model.Nama</td>
+        </tr>
+        <tr>
+            <td><b>Tipe Kamar</b></td>
+            <td>@Model.TipeKamar</td>
+        </tr>
+        <tr>
+            <td><b>Check In</b></td>
+            <td>@Model.CheckInTime</td>
+        </tr>
+        <tr>
+            <td><b>Durasi</b></td>
+            <td>@ViewBag.Malam malam</td>
+        </tr>
+        <tr>
+            <td><b>Total Bayar</b></td>
+            <td><b>Rp @ViewBag.Total</b></td>
+        </tr>
+    </table>
+
+    <br />
+
+    <a href="/DataCheckIn" class="btn">Kembali</a>
+</div>
+
+<style>
+    .container {
+        width: 420px;
+        margin: 80px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 20px 40px rgba(0,0,0,.25);
+    }
+
+    .btn {
+        display: block;
+        text-align: center;
+        padding: 12px;
+        background: #2c3e50;
+        color: white;
+        text-decoration: none;
+        border-radius: 8px;
+    }
+</style>

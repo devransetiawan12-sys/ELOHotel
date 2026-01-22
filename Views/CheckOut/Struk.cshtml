@@ -1,0 +1,21 @@
+﻿@model ELOHotel.Models.CheckIn
+
+<div class="card-box">
+    <h2>Struk Pembayaran</h2>
+
+<pre>
+===== ELOHotel =====
+NIK          : @Model.NIK
+Nama         : @Model.Nama
+Tipe Kamar   : @Model.TipeKamar
+Check-in     : @Model.CheckInTime
+Check-out    : @ViewBag.Now
+Durasi       : @ViewBag.Malam malam
+Total        : Rp @ViewBag.Total
+Metode Bayar : @ViewBag.Metode
+====================
+TERIMA KASIH
+</pre>
+
+    <a href="/" class="btn-main">Kembali</a>
+</div>

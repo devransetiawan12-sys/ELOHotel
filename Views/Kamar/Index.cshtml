@@ -1,0 +1,176 @@
+﻿@{
+    ViewData["Title"] = "Data Kamar";
+}
+
+<div class="hero">
+
+    <!-- JUDUL -->
+    <div id="menuUtama">
+        <h1>Selamat Datang di <span>ELOHotel</span></h1>
+        <p>Pilih tipe kamar terbaik untuk kenyamanan Anda</p>
+
+        <div class="card-container">
+            <div class="card white" onclick="showStandar()">
+                <h2>Kamar Standar</h2>
+                <p>Nyaman • Bersih • Terjangkau</p>
+                <span class="price green">Rp 200.000 / malam</span>
+            </div>
+
+            <div class="card white" onclick="showMewah()">
+                <h2>Kamar Mewah</h2>
+                <p>Luas • Elegan • Premium</p>
+                <span class="price gold">Rp 300.000 / malam</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- DETAIL STANDAR -->
+    <div id="detailStandar" class="detail-box">
+        <h2>Kamar Standar</h2>
+        <h4>Fasilitas</h4>
+        <ul>
+            <li>Kamar 4 x 5</li>
+            <li>Kasur</li>
+            <li>AC</li>
+            <li>Meja & Kursi</li>
+            <li>Balkon</li>
+            <li>Kamar Mandi</li>
+        </ul>
+
+        <button onclick="backMenu()">Kembali ke Menu Utama</button>
+    </div>
+
+    <!-- DETAIL MEWAH -->
+    <div id="detailMewah" class="detail-box">
+        <h2>Kamar Mewah</h2>
+        <h4>Fasilitas</h4>
+        <ul>
+            <li>Kamar 5 x 5</li>
+            <li>Kasur</li>
+            <li>AC</li>
+            <li>Meja & Kursi</li>
+            <li>Balkon</li>
+            <li>Kamar Mandi</li>
+            <li>Smart TV</li>
+            <li>PlayStation 5</li>
+        </ul>
+
+        <button onclick="backMenu()">Kembali ke Menu Utama</button>
+    </div>
+
+</div>
+
+<style>
+
+    .hero {
+        min-height: 80vh;
+        text-align: center;
+        padding-top: 70px;
+        color: white;
+    }
+
+        .hero h1 {
+            color: #b5b5b5; /* SELAMAT DATANG DI */
+        }
+
+            .hero h1 span {
+                color: #777b7e; /* ELOHotel */
+            }
+
+
+    .card-container {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 60px;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 280px;
+        padding: 35px;
+        border-radius: 18px;
+        cursor: pointer;
+        transition: .3s;
+    }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+    .white {
+        background: white;
+        color: #333;
+        box-shadow: 0 20px 40px rgba(0,0,0,.3);
+    }
+
+    .price {
+        display: block;
+        margin-top: 15px;
+        font-weight: bold;
+    }
+
+    .green {
+        color: #00aa88;
+    }
+
+    .gold {
+        color: #d4a100;
+    }
+
+    .detail-box {
+        display: none;
+        background: white;
+        color: #333;
+        width: 420px;
+        margin: 80px auto;
+        padding: 35px;
+        border-radius: 20px;
+        box-shadow: 0 25px 50px rgba(0,0,0,.35);
+    }
+
+        .detail-box h2 {
+            margin-bottom: 10px;
+        }
+
+        .detail-box ul {
+            text-align: left;
+            margin: 20px 0;
+        }
+
+            .detail-box ul li {
+                margin-bottom: 8px;
+            }
+
+    button {
+        padding: 12px 20px;
+        border: none;
+        border-radius: 10px;
+        background: #4a90e2;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+        button:hover {
+            background: #357abd;
+        }
+</style>
+
+<script>
+    function showStandar() {
+        document.getElementById("menuUtama").style.display = "none";
+        document.getElementById("detailStandar").style.display = "block";
+    }
+
+    function showMewah() {
+        document.getElementById("menuUtama").style.display = "none";
+        document.getElementById("detailMewah").style.display = "block";
+    }
+
+    function backMenu() {
+        document.getElementById("menuUtama").style.display = "block";
+        document.getElementById("detailStandar").style.display = "none";
+        document.getElementById("detailMewah").style.display = "none";
+    }
+</script>

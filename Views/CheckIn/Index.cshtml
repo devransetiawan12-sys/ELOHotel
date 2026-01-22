@@ -1,0 +1,37 @@
+﻿@model ELOHotel.Models.CheckIn
+
+<div class="card-box">
+    <h2>Check In</h2>
+
+    <form method="post" action="/CheckIn/Proses">
+        <label>NIK</label>
+        <input name="NIK" required />
+
+        <label>Nama</label>
+        <input name="Nama" required />
+
+        <label>Tanggal & Jam Check In</label>
+        <input type="datetime-local" name="CheckInTime" required />
+
+        <label>Tipe Kamar</label>
+        <select name="TipeKamar" id="tipe" onchange="setHarga()" required>
+            <option value="">-- pilih --</option>
+            <option value="Standar">Standar</option>
+            <option value="Mewah">Mewah</option>
+        </select>
+
+        <label>Harga / malam</label>
+        <input id="harga" readonly />
+
+        <button type="submit">Simpan</button>
+    </form>
+</div>
+
+<script>
+    function setHarga() {
+        const tipe = document.getElementById("tipe").value;
+        document.getElementById("harga").value =
+            tipe === "Standar" ? "200000" :
+            tipe === "Mewah" ? "300000" : "";
+    }
+</script>
